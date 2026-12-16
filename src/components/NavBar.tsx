@@ -119,6 +119,20 @@ const NavBar = ({
           className="text-lg font-semibold tracking-tight whitespace-nowrap hover:underline underline-offset-4 decoration-1"
         >
           CodeWithDara
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 20 22"
+            className="inline-block h-[18px] w-[16px] align-[-2px] text-[#27734d]"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="m10 1 3.2 4.5h-2l3.7 5h-2.4l4.3 5.5H3.2l4.3-5.5H5.1l3.7-5h-2L10 1Z" />
+            <path d="M10 16v4" />
+            <circle cx="10" cy="8" r="1" fill="#b84444" stroke="none" />
+          </svg>
         </button>
 
         <nav

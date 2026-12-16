@@ -70,6 +70,47 @@ body {
   overflow-x: clip;
 }
 
+.snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.snowflake {
+  position: absolute;
+  top: -8vh;
+  display: block;
+  color: #fff;
+  filter: drop-shadow(0 0 1px rgb(80 95 108 / 75%))
+    drop-shadow(0 1px 2px rgb(34 45 39 / 18%));
+  will-change: transform;
+  animation: snowfall var(--snow-duration) linear infinite;
+  animation-delay: var(--snow-delay);
+}
+
+.snowflake svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes snowfall {
+  from {
+    transform: translate3d(0, -8vh, 0) rotate(0deg);
+  }
+  to {
+    transform: translate3d(var(--snow-drift), 108vh, 0) rotate(var(--snow-rotation));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall {
+    display: none;
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

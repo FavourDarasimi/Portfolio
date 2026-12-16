@@ -35,9 +35,15 @@ const Home: React.FC<HomeProps> = ({
       className="min-h-[calc(100vh-var(--nav-h))] flex items-center px-4 sm:px-6 md:px-8 py-16 sm:py-24"
     >
       <Reveal className="w-full">
-        <div className="flex items-center gap-2.5 text-[11px] uppercase tracking-[0.18em] font-medium text-ink-soft">
-          <span className="w-1.5 h-1.5 rounded-full bg-ink shrink-0" />
-          <span>Available for work &amp; projects</span>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+          <div className="flex items-center gap-2.5 text-[11px] uppercase tracking-[0.18em] font-medium text-ink-soft">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#27734d] shrink-0" />
+            <span>Available for work &amp; projects</span>
+          </div>
+          <span className="inline-flex items-center gap-1.5 border border-[#dce9df] bg-[#f7fbf8] px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.12em] text-[#276342]">
+            <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#b84444]" />
+            Season&apos;s Greetings
+          </span>
         </div>
 
         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tighter leading-[0.98] mt-8 break-words [overflow-wrap:anywhere]">

@@ -9,6 +9,7 @@ import Projects from "./sections/Projects";
 import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
 import { Toaster } from "sonner";
+import Snowfall from "./components/Snowfall";
 
 function App() {
   const navRef = useRef<HTMLDivElement>(null);
@@ -26,6 +27,7 @@ function App() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Toaster position="top-center" theme="light" />
+      <Snowfall />
       <div className="max-w-[1180px] mx-auto w-full">
         <NavBar
           navRef={navRef}
