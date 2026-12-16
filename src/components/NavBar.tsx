@@ -3,10 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
   Cancel01Icon,
-  Github01Icon,
-  Mail01Icon,
   Menu01Icon,
-  NewTwitterIcon,
 } from "@hugeicons/core-free-icons";
 import { Moon, Sun } from "lucide-react";
 
@@ -45,24 +42,6 @@ const NavBar = ({
     { label: "Contact", ref: contactRef },
   ];
 
-  const socialItems = [
-    {
-      label: "GitHub",
-      href: "https://github.com/FavourDarasimi",
-      icon: Github01Icon,
-    },
-    {
-      label: "X",
-      href: "https://x.com/code_with_dara",
-      icon: NewTwitterIcon,
-    },
-    {
-      label: "Email",
-      href: "mailto:darasimi0603@gmail.com",
-      icon: Mail01Icon,
-    },
-  ];
-
   const linkClass =
     "whitespace-nowrap text-sm text-ink-soft hover:text-ink hover:underline underline-offset-4 decoration-1 focus-visible:text-ink focus-visible:underline transition-colors duration-150";
 
@@ -79,24 +58,6 @@ const NavBar = ({
         >
           {label}
         </button>
-      ))}
-    </div>
-  );
-
-  const SocialLinks = () => (
-    <div className="flex items-center gap-1">
-      {socialItems.map(({ label, href, icon }) => (
-        <a
-          key={label}
-          href={href}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={label}
-          title={label}
-          className="inline-flex h-8 w-8 items-center justify-center text-ink-soft hover:text-ink focus-visible:text-ink transition-colors duration-150"
-        >
-          <HugeiconsIcon icon={icon} size={17} />
-        </a>
       ))}
     </div>
   );
@@ -145,7 +106,6 @@ const NavBar = ({
           className="hidden lg:flex items-center gap-10"
         >
           <NavLinks />
-          <SocialLinks />
           <button
             type="button"
             onClick={onToggleTheme}
@@ -195,9 +155,6 @@ const NavBar = ({
           >
             <div className="flex flex-col items-start gap-5">
               <NavLinks />
-              <div className="pt-2">
-                <SocialLinks />
-              </div>
             </div>
           </motion.div>
         )}

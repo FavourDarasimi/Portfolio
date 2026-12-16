@@ -123,6 +123,21 @@ body {
   height: 100%;
 }
 
+.skill-blueprint {
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--rule) 32%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--rule) 32%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 20px 20px;
+}
+
 @keyframes snowfall {
   from {
     transform: translate3d(0, -8vh, 0) rotate(0deg);
