@@ -8,8 +8,11 @@ import {
   Menu01Icon,
   NewTwitterIcon,
 } from "@hugeicons/core-free-icons";
+import { Moon, Sun } from "lucide-react";
 
 type NavBarProps = {
+  isDarkMode: boolean;
+  onToggleTheme: () => void;
   navRef: React.RefObject<HTMLDivElement | null>;
   homeRef: React.RefObject<HTMLDivElement | null>;
   aboutRef: React.RefObject<HTMLDivElement | null>;
@@ -21,6 +24,8 @@ type NavBarProps = {
 };
 
 const NavBar = ({
+  isDarkMode,
+  onToggleTheme,
   navRef,
   homeRef,
   aboutRef,
@@ -141,20 +146,42 @@ const NavBar = ({
         >
           <NavLinks />
           <SocialLinks />
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
+            aria-pressed={isDarkMode}
+            title={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
+            className="inline-flex h-10 w-10 items-center justify-center border border-rule text-ink-soft hover:bg-secondary hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-colors duration-150"
+          >
+            {isDarkMode ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
+          </button>
         </nav>
 
-        <button
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
-          aria-expanded={menuOpen}
-          className="lg:hidden p-2 -ml-2 text-ink"
-        >
-          {menuOpen ? (
-            <HugeiconsIcon icon={Cancel01Icon} size={22} />
-          ) : (
-            <HugeiconsIcon icon={Menu01Icon} size={22} />
-          )}
-        </button>
+        <div className="flex items-center gap-2 lg:hidden">
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
+            aria-pressed={isDarkMode}
+            title={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
+            className="inline-flex h-10 w-10 items-center justify-center border border-rule text-ink-soft hover:bg-secondary hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-colors duration-150"
+          >
+            {isDarkMode ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
+          </button>
+          <button
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={menuOpen}
+            className="p-2 -ml-2 text-ink"
+          >
+            {menuOpen ? (
+              <HugeiconsIcon icon={Cancel01Icon} size={22} />
+            ) : (
+              <HugeiconsIcon icon={Menu01Icon} size={22} />
+            )}
+          </button>
+        </div>
       </div>
 
       <AnimatePresence initial={false}>

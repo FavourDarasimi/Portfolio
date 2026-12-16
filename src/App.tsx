@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import NavBar from "./components/NavBar";
 import Home from "./sections/Home";
@@ -12,6 +12,9 @@ import { Toaster } from "sonner";
 import Snowfall from "./components/Snowfall";
 
 function App() {
+  const [isDarkMode, setIsDarkMode] = useState(() =>
+    document.documentElement.classList.contains("dark"),
+  );
   const navRef = useRef<HTMLDivElement>(null);
   const homeRef = useRef<HTMLDivElement>(null);
   const aboutRef = useRef<HTMLDivElement>(null);
@@ -24,12 +27,22 @@ function App() {
     ref.current?.scrollIntoView({ behavior: "smooth" });
   };
 
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", isDarkMode);
+    window.localStorage.setItem("portfolio-theme", isDarkMode ? "dark" : "light");
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", isDarkMode ? "#0b0b0b" : "#ffffff");
+  }, [isDarkMode]);
+
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <Toaster position="top-center" theme="light" />
+      <Toaster position="top-center" theme={isDarkMode ? "dark" : "light"} />
       <Snowfall />
       <div className="max-w-[1180px] mx-auto w-full">
         <NavBar
+          isDarkMode={isDarkMode}
+          onToggleTheme={() => setIsDarkMode((darkMode) => !darkMode)}
           navRef={navRef}
           homeRef={homeRef}
           aboutRef={aboutRef}

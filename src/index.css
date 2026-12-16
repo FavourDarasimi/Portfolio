@@ -65,6 +65,33 @@
   --nav-h: 68px;
 }
 
+.dark {
+  color-scheme: dark;
+
+  --ink: #f5f5f5;
+  --ink-soft: #a3a3a3;
+  --rule: #303030;
+
+  --background: #0b0b0b;
+  --foreground: var(--ink);
+  --card: #111111;
+  --card-foreground: var(--ink);
+  --popover: #111111;
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: #0b0b0b;
+  --secondary: #1a1a1a;
+  --secondary-foreground: var(--ink);
+  --muted: #1a1a1a;
+  --muted-foreground: var(--ink-soft);
+  --accent: #1a1a1a;
+  --accent-foreground: var(--ink);
+  --destructive: var(--ink);
+  --border: var(--rule);
+  --input: var(--rule);
+  --ring: var(--ink);
+}
+
 html,
 body {
   overflow-x: clip;

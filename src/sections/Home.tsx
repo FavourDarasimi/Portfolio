@@ -40,7 +40,7 @@ const Home: React.FC<HomeProps> = ({
             <span className="w-1.5 h-1.5 rounded-full bg-[#27734d] shrink-0" />
             <span>Available for work &amp; projects</span>
           </div>
-          <span className="inline-flex items-center gap-1.5 border border-[#dce9df] bg-[#f7fbf8] px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.12em] text-[#276342]">
+          <span className="inline-flex items-center gap-1.5 border border-rule bg-secondary px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.12em] text-ink-soft">
             <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#b84444]" />
             Season&apos;s Greetings
           </span>
@@ -66,7 +66,7 @@ const Home: React.FC<HomeProps> = ({
         <div className="flex flex-wrap items-center gap-3 mt-10">
           <Button
             onClick={() => scrollToSection(projectsRef)}
-            className="h-12 px-7 text-sm font-semibold bg-ink text-white border border-ink hover:bg-transparent hover:text-ink transition-colors duration-200 cursor-pointer"
+            className="h-12 px-7 text-sm font-semibold bg-ink text-primary-foreground border border-ink hover:bg-transparent hover:text-ink transition-colors duration-200 cursor-pointer"
           >
             View Projects
           </Button>
@@ -74,7 +74,7 @@ const Home: React.FC<HomeProps> = ({
           <Button
             onClick={handleDownload}
             variant="outline"
-            className="h-12 px-7 text-sm font-semibold bg-transparent text-ink border border-ink shadow-none hover:bg-ink hover:text-white transition-colors duration-200 cursor-pointer"
+            className="h-12 px-7 text-sm font-semibold bg-transparent text-ink border border-ink shadow-none hover:bg-ink hover:text-primary-foreground transition-colors duration-200 cursor-pointer"
           >
             Download CV
           </Button>

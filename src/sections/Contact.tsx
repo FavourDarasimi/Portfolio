@@ -171,7 +171,7 @@ const Contact: React.FC<ContactProps> = ({ contactRef }) => {
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="h-12 px-8 text-sm font-semibold bg-ink text-white border border-ink shadow-none hover:bg-transparent hover:text-ink transition-colors duration-200 cursor-pointer disabled:cursor-not-allowed"
+              className="h-12 px-8 text-sm font-semibold bg-ink text-primary-foreground border border-ink shadow-none hover:bg-transparent hover:text-ink transition-colors duration-200 cursor-pointer disabled:cursor-not-allowed"
             >
               {isSubmitting ? "Sending Message..." : "Send Message"}
             </Button>
