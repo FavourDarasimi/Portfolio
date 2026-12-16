@@ -30,7 +30,7 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
     {
       title: "Auth System",
       description:
-        "Designed a security-hardened authentication system that closes common account-takeover gaps: TOTP MFA with backup codes, refresh-token rotation with reuse detection, brute-force lockouts, and full login audit trails — built as a reusable drop-in module for other projects.",
+        "Built a reusable Django REST authentication system with email verification, password reset, TOTP-based MFA, and backup codes. Added hashed refresh-token rotation with reuse detection, session revocation, brute-force lockouts, and auditable login events to make authentication safer to integrate across applications.",
       hasMockup: false,
       highlights: [
         "TOTP MFA & Backup Code Generation",
@@ -45,7 +45,7 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
     {
       title: "GemmaCode",
       description:
-        "Built a full-stack AI coding assistant end to end — from secure login (JWT + GitHub/Google OAuth) to real-time streaming chat with persistent history — demonstrating the ability to ship a complete, production-style LLM-powered product solo.",
+        "Built a full-stack AI coding assistant with a Next.js chat interface, Django API, and Google Gemma. Implemented streamed model responses, persistent conversation history, code rendering, and Google/GitHub OAuth so users can return to previous coding sessions.",
       imageUrl: [gemmacodeLaptop, gemmacodeMobile],
       liveUrl: "https://gemma-code-frontend.vercel.app/",
       frontendUrl: "https://github.com/FavourDarasimi/Gemma-Code-Frontend.git",
@@ -56,7 +56,7 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
     {
       title: "Notification System",
       description:
-        "Built a real-time notification microservice that guarantees reliable delivery at scale — automatic retries with backoff, idempotency keys to prevent duplicate sends, and full delivery audit logs — plus scheduled digest emails and automated data cleanup to keep the system self-maintaining.",
+        "Built an asynchronous notification service with Django, Celery, Redis, and Pusher for in-app and email delivery. Added idempotent event creation, channel-specific delivery tracking, configurable user preferences, exponential-backoff retries for email tasks, scheduled daily digests, and automatic cleanup of old notifications.",
       hasMockup: false,
       highlights: [
         "Celery & Redis Distributed Task Queue",
@@ -64,14 +64,14 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
         "Idempotency Keys (Prevent Duplicate Delivery)",
         "Pusher Websockets & Scheduled Digest Mail",
       ],
-      projectUrl: "https://github.com/FavourDarasimi/Auth-System.git",
+      projectUrl: "https://github.com/FavourDarasimi/Notification-System.git",
       techStack: ["Python", "Django", "Django REST Framework", "Celery", "Redis", "Pusher"],
       featured: true,
     },
     {
       title: "Plantley",
       description:
-        "Built an ML-powered app that gives instant tomato disease diagnosis from a photo, enabling early intervention without needing an agricultural expert on hand — paired a camera-capture frontend with a Django API serving a Keras CNN model.",
+        "Built a tomato-leaf diagnosis app that accepts uploaded or camera-captured images and sends them to a Django API running a TensorFlow/Keras classifier. Returns the predicted disease class and confidence in a mobile-friendly results flow, helping growers quickly assess possible plant disease.",
       imageUrl: [plantleyLaptop, plantleyMobile],
       liveUrl: "http://plantley.vercel.app/",
       frontendUrl: "https://github.com/FavourDarasimi/Plantley.git",
@@ -82,7 +82,7 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
     {
       title: "Veylora Interiors",
       description:
-        "Built an interactive portfolio site that helps an interior design studio showcase past work convincingly — including a before/after comparison slider that lets prospective clients see transformation quality at a glance.",
+        "Built a multi-page portfolio for an interior design studio, with browsable services and project case studies. Added side-by-side before-and-after comparisons, project detail pages, testimonials, and consultation and contact forms to help prospective clients explore the work and make an inquiry.",
       imageUrl: [veyloraLaptop, veyloraMobile],
       liveUrl: "https://veylora-interiors.vercel.app/",
       projectUrl: "https://github.com/FavourDarasimi/Veylora-Interiors.git",
@@ -92,7 +92,7 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
     {
       title: "Steel Groove Construction",
       description:
-        "Built a multi-page marketing site that communicates a construction firm's process and credibility to prospective clients, using animated process breakdowns and a dedicated project showcase to build trust before first contact.",
+        "Created a responsive construction-company website that presents its services, project gallery, and delivery process. Added dedicated process and work sections, testimonials, and a contact page so prospective clients can review the company's capabilities and get in touch.",
       imageUrl: [steelgrooveLaptop, steelgrooveMobile],
       liveUrl: "http://steel-groove-construction.vercel.app/",
       projectUrl: "https://github.com/FavourDarasimi/Steel-Groove-Construction",
@@ -102,17 +102,17 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
     {
       title: "Nexus Events",
       description:
-        "Designed and built a 5-page luxury brand site from scratch, translating a premium positioning (dark/gold theme, custom animations) into a cohesive multi-page experience with an interactive filterable gallery.",
+        "Built a five-page event-planning website spanning home, about, services, gallery, and contact. Added a category-filtered gallery with image lightbox navigation, animated transitions, and an inquiry form for event details so visitors can explore services and past event concepts.",
       imageUrl: [nexusLaptop, nexusMobile],
       liveUrl: "https://nexus-events.pxxl.run/",
-      projectUrl: "https://github.com/FavourDarasimi/Blogify-Space-v2.git",
+      projectUrl: "https://github.com/FavourDarasimi/Nexus-Events.git",
       techStack: ["TypeScript", "Next.js", "Tailwind CSS", "Framer Motion"],
       featured: true,
     },
     {
       title: "AuraByDassy",
       description:
-        "Built a full-stack e-commerce platform that lets a Nigerian fashion brand sell directly online — replacing manual/social-media order-taking with a self-service storefront and a custom admin dashboard for inventory and order tracking.",
+        "Built a fashion storefront and admin dashboard backed by Supabase for product and category management. Added a searchable, paginated catalog, product image uploads, inventory controls, and a shopping cart with WhatsApp order handoff.",
       imageUrl: [aurabydassyLaptop, aurabydassyMobile],
       liveUrl: "http://aurabydassy.shop/",
       projectUrl: "https://github.com/FavourDarasimi/AuraByDassy",
@@ -125,7 +125,7 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
     {
       title: "Velion",
       description:
-        "Built a modern dealership site for Velion Motors — hand-picked cars with transparent pricing, filterable collection, showroom with detail dialogs, financing calculator, trade-in estimator, and test-drive booking in a responsive dark/light experience.",
+        "Built a responsive dealership site with a filterable vehicle collection and detail dialogs. Added an interactive financing calculator, test-drive booking flow, and trade-in valuation form to guide shoppers from browsing to inquiry.",
       hasMockup: false,
       highlights: [
         "Filterable Collection by Body Type",
@@ -140,7 +140,7 @@ const Projects: React.FC<ProjectProps> = ({ projectsRef }) => {
     {
       title: "MockDrop",
       description:
-        "Built a zero-friction developer tool that turns pasted JSON into a live, CORS-enabled REST endpoint in seconds — with status-code simulation, Redis-backed 24-hour expiry, rate limiting, and one-click copy.",
+        "Built a developer tool that turns a JSON object or array into a shareable REST endpoint. Implemented Redis-backed 24-hour expiry, configurable 200/404/500 responses, CORS-enabled reads, payload validation, and IP-based rate limiting for API testing.",
       hasMockup: false,
       highlights: [
         "Paste JSON → Live GET Endpoint",
