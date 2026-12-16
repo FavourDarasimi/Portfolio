@@ -127,10 +127,6 @@ const Skills: React.FC<SkillsProps> = ({ skillsRef }) => {
               </p>
 
               <div className="skill-blueprint relative mt-6 h-[320px] overflow-hidden border border-rule bg-background">
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-x-4 bottom-4 h-px bg-ink/25"
-                />
                 <motion.ul
                   aria-label={`${category.title} technologies`}
                   variants={iconListVariants}
